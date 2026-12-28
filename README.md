@@ -6,8 +6,8 @@ This repository contains my ICT Lab tasks and practical work completed during th
 ## Course Information
 - **Course:** Applications of ICT
 - **Department:** Computer Engineering
-- **University:** UET Lahore
-- **Session:** 2026
+- **University:** UET, Lahore
+- **Session:** 2026 Fall
 
 ## Lab Work
 
@@ -24,12 +24,6 @@ This repository contains my ICT Lab tasks and practical work completed during th
 - Lab Task 4 (ii)
 - Lab Task 5
 - Lab Task 6
-
-## Learning Goals
-- Improve my computer skills.
-- Learn programming concepts.
-- Organize my practical work using Git and GitHub.
-- Learn version control using Git and GitHub.
 
 **Created by:** Abdul Hadi Butt  
 **Roll Number:** 2026-CYS-95
